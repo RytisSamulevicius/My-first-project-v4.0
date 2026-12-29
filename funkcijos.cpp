@@ -9,6 +9,7 @@
 void skaiciuotiZodzius()
 {
     std::map<std::string, int> zodziuDazniai;
+    std::map<std::string, std::set<int>> zodziuEilutes;
     std::ifstream failas("tekstas.txt");
 
     if (!failas)
@@ -19,8 +20,12 @@ void skaiciuotiZodzius()
 
     std::string eilute;
 
+    int eilutesNumeris = 0;
+
     while (std::getline(failas, eilute))
     {
+        eilutesNumeris++;
+        
         std::istringstream eilutesSrautas(eilute);
 
         std::string zodis;
@@ -48,6 +53,7 @@ void skaiciuotiZodzius()
             if (!zodis.empty())
             {
                 zodziuDazniai[zodis]++;
+                zodziuEilutes[zodis].insert(eilutesNumeris);
             }
         }
     }
@@ -57,6 +63,21 @@ void skaiciuotiZodzius()
         if (pora.second > 1)
         {
             rezultatuFailas << pora.first << ": " << pora.second << "\n";
+        }
+    }
+    std::ofstream crossReferenceFailas("cross_reference.txt");
+
+    for (const auto& pora :zodziuDazniai)
+    {
+        if (pora.second > 1)
+        {
+            crossReferenceFailas << pora.first << ": ";
+
+            for (int nr : zodziuEilutes[pora.first])
+            {
+                crossReferenceFailas << nr << " ";
+            }
+            crossReferenceFailas << "\n";
         }
     }
 }
