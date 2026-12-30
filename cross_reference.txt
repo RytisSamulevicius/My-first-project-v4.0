@@ -1,103 +1,223 @@
 Eilutes su pasikartojanciais zodziais:
 
-a: 3 33 39 41 42 43 44 51 56 63 67 
+akademija: 87 88 
 akmens: 4 20 
+aktas: 138 
+aktyviai: 79 102 
+albumo: 86 91 
+aleksandro: 74 76 116 
 amžiaus: 22 43 
 amžius: 4 36 
 amžių: 4 36 
+apie: 2 79 126 128 
+atkurti: 77 133 
+atkūrimo: 98 114 139 
+atr: 71 79 
+atsidūrė: 122 128 
 aukštaičiai: 45 66 
+aušra: 108 112 
+bajorai: 73 78 79 
+bajorų: 73 96 97 
 baltai: 25 38 51 
 baltijos: 12 15 65 
 baltų: 37 44 46 56 59 60 66 68 
+bet: 132 138 139 
 bronzos: 4 22 24 38 
-buvo: 15 32 37 62 64 
-dalis: 32 68 
+buvo: 15 32 37 62 64 82 93 98 104 124 126 128 138 139 
+dalis: 32 68 126 
+dar: 87 128 
+daugiausia: 3 110 
+dauguma: 32 139 
+dešimtmetyje: 109 
+dešimtmečio: 89 114 
+didysis: 64 85 120 
 didėjo: 11 36 
 dirbiniai: 24 34 56 
 dirbinių: 8 22 
+dėl: 38 138 139 
 ekspansiją: 60 63 
 elnių: 7 9 
 europos: 16 24 
+galutinai: 88 97 
+gauti: 38 100 
 geležies: 4 34 36 39 
 gentys: 44 46 66 
 genčių: 47 56 68 
 gintaro: 22 23 37 
-gyventojų: 32 47 68 
+grottgerio: 91 
+gubernijų: 89 99 127 
+gyventojų: 32 47 68 128 
 gyvulininkyste: 16 20 
 gyvulininkystės: 12 26 
-iki: 3 62 
-ir: 4 8 9 11 12 17 18 20 22 23 25 26 27 31 32 35 36 38 39 40 42 43 44 45 47 56 58 59 61 63 65 66 68 
-iš: 3 6 8 16 24 34 37 39 44 56 59 66 
-jos: 44 47 
+iki: 3 62 82 123 
+imperijos: 37 124 
+imta: 33 73 89 
+ir: 4 8 9 11 12 17 18 20 22 23 25 26 27 31 32 35 36 38 39 40 42 43 44 45 47 56 58 59 61 63 65 66 68 72 79 81 82 83 85 88 92 94 100 106 111 112 116 119 125 127 128 132 138 139 
+iš: 3 6 8 16 24 34 37 39 44 56 59 66 86 89 91 99 110 127 131 137 
+išskyrus: 71 99 
+jau: 20 114 139 
+jos: 44 47 76 138 
 jotvingiai: 45 65 
 jotvingių: 58 63 
-jų: 18 44 68 
+judėjimo: 111 113 116 
+jų: 18 44 68 99 
+kad: 82 138 
+kairės: 137 
 kapinynų: 41 43 
+karaliumi: 67 139 
+karas: 78 132 
+karinė: 138 139 
+kariuomenė: 123 131 139 
+kariuomenę: 78 125 128 
+karo: 62 92 121 122 126 127 134 
+kartu: 127 132 
+katalikų: 88 104 
 keramikos: 14 16 18 25 
 kito: 40 46 
+knygnešių: 103 106 
+komitetas: 80 138 
 kr: 12 15 19 20 24 33 
+krašte: 98 100 
 kristų: 2 10 16 31 35 
-kultūra: 5 10 14 15 18 19 25 41 42 43 
+kultūra: 5 10 14 15 18 19 25 41 42 43 83 
 kultūros: 8 16 17 41 
+kunigas: 137 
+kuri: 39 104 138 
 laidoti: 33 41 
 laikotarpio: 8 47 
 laikotarpiu: 9 10 36 
+ldk: 71 77 79 89 
+lenkų: 81 139 
+lietuva: 82 121 122 125 134 138 139 
 lietuviai: 45 46 66 
-lietuvių: 45 58 66 
-lietuvoje: 2 10 18 19 31 34 41 
-lietuvos: 6 7 8 16 19 24 25 41 43 52 66 67 68 
-lietuvą: 56 68 
+lietuviams: 100 118 
+lietuvišką: 102 112 
+lietuvių: 45 58 66 82 101 102 108 109 111 114 115 117 119 138 
+lietuvoje: 2 10 18 19 31 34 41 70 74 80 81 92 95 104 106 112 
+lietuvos: 6 7 8 16 19 24 25 41 43 52 66 67 68 72 78 79 86 88 89 112 114 115 120 123 126 128 131 133 135 137 138 139 
+lietuvą: 56 68 78 106 132 
+luomas: 94 96 
+mažojoje: 106 112 
 medžiokle: 9 11 
+metais: 121 134 
+mokytojais: 99 118 
+monarchijos: 139 
+muziejus: 86 137 
 nadruviai: 45 64 
 nemuno: 10 12 14 42 
-nuo: 2 19 39 41 43 56 63 
+nuo: 2 19 39 41 43 56 63 73 89 98 101 114 118 122 127 
 ordinas: 60 62 63 68 
 ordino: 62 68 
-pabaigoje: 6 47 
+pabaigoje: 6 47 115 131 139 
 paleolito: 6 8 
 paltanavičius: 30 55 
+panaikinta: 94 97 
+panaikintas: 88 117 
+pasaulinio: 121 122 134 
 pasiekė: 6 16 
+per: 24 102 126 138 
 pietų: 6 18 44 
 piliakalniai: 32 49 
 piliakalnis: 29 54 
 pilkapių: 25 42 43 
 pirmieji: 6 7 24 34 
+pirmojo: 108 121 122 134 
+pirmųjų: 2 122 
 plitusia: 18 19 
+po: 35 71 80 92 119 
+politika: 81 116 
 pr: 12 15 19 20 24 33 
-pradėjo: 33 44 60 62 63 
-pradėta: 31 39 
+pradėjo: 33 44 60 62 63 97 131 
+pradėta: 31 39 81 83 98 101 112 
+pradų: 81 98 
+pradžioje: 74 85 109 139 
+pradžios: 3 73 
+prancūzijos: 78 79 
 prie: 11 61 
 prieš: 2 10 16 31 35 62 
+priešinosi: 62 102 104 
+priėmė: 120 139 
 prūsų: 58 59 64 
+reforma: 74 94 
+režimas: 74 80 
+rusai: 83 99 
+rusijoje: 92 128 138 
+rusijos: 70 71 74 77 80 88 99 104 119 124 126 128 132 138 139 
+rusų: 82 83 98 
 rytų: 19 25 31 43 44 
 sandūroje: 31 35 
+savivalda: 94 97 
+savo: 73 138 
 selemonas: 30 55 
 skalviai: 45 65 
 skatino: 27 56 
-su: 18 19 38 43 49 
+sovietų: 138 139 
+spaudos: 101 117 
+su: 18 19 38 43 49 127 138 
+sudarė: 48 119 133 
+sukilimas: 64 91 
+sukilimo: 80 93 
+susikūrė: 67 139 
+sąjungos: 56 138 
 sėliai: 45 46 
-tapo: 43 49 
+tapo: 43 49 109 113 
+taryba: 137 138 139 
+tarybos: 139 
+tauta: 102 111 
+tautinio: 108 111 113 116 
+tautos: 45 119 
 teritorijoje: 7 8 
-teritoriją: 6 16 24 44 
-tik: 46 59 
+teritorijos: 46 124 
+teritoriją: 6 16 24 44 123 
+tik: 46 59 83 99 131 138 
+turėjo: 57 73 125 
 tūkstantmečio: 16 35 
+universitetas: 75 87 
 užkariauti: 62 64 65 
-vakarų: 18 25 43 44 
-valstybė: 58 67 
-valstybės: 3 57 66 
+užnemunę: 71 99 
+vadovavo: 75 80 
+vakarų: 18 25 43 44 89 98 
+valdymas: 116 124 
+valdymo: 74 83 
+valdžia: 70 126 
+valdžios: 83 97 
+valstiečių: 94 
+valstybė: 58 67 82 
+valstybės: 3 57 66 114 135 138 139 
+valstybę: 133 138 
+varšuvos: 91 111 139 
+vasario: 138 
+veiksmus: 62 126 
 vertėsi: 11 16 20 
 vidurio: 24 41 63 
 viduryje: 16 67 
+viena: 18 139 
+vilniaus: 72 75 85 86 87 96 120 
+vilniuje: 87 138 139 
 virvelinės: 16 18 
-vokiečių: 62 63 64 68 
+visi: 73 93 
+visoje: 80 92 
+visą: 36 123 125 
+vokietija: 138 
+vokietijos: 123 125 131 132 138 139 
+vokiečių: 62 63 64 68 130 131 
+vyravo: 10 83 
+vyriausybė: 139 
+vyrų: 79 128 
 vėliau: 46 57 59 68 
-ėmė: 31 39 56 64 66 
-į: 4 5 19 24 37 56 59 60 63 68 
+ypač: 56 81 
+ėmė: 31 39 56 64 66 111 
+į: 4 5 19 24 37 56 59 60 63 68 72 79 106 126 128 130 138 139 
+įgyvendinti: 98 101 138 
+Šaulys: 137 
 Šiuo: 9 36 
+šalies: 82 97 139 
 šiaurinių: 7 9 
+švietimo: 74 75 
 ūkio: 13 26 
+Žemaičių: 105 112 
 žemaičiai: 45 66 
 žemdirbystė: 40 43 48 
-žemes: 37 58 59 60 63 
+žemes: 37 58 59 60 63 71 
 žemėlapis: 45 51 66 
 žmonės: 6 11 16 20 

@@ -46,7 +46,7 @@ void skaiciuotiZodzius()
                     std::tolower(static_cast<unsigned char>(raide))
                 );
             }
-            if (!zodis.empty())
+            if (zodis.size() > 1 && !yraRomenuSkaicius(zodis))
             {
                 zodziuDazniai[zodis]++;
                 zodziuEilutes[zodis].insert(eilutesNumeris);
@@ -158,4 +158,10 @@ std::string filtruotiZodi(const std::string& zodis)
     }
 
     return rezultatas;
+}
+bool yraRomenuSkaicius(const std::string& zodis)
+{
+    return zodis == "i" ||
+           zodis == "ii" ||
+           zodis == "iii";
 }
