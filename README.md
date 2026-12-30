@@ -28,19 +28,19 @@ Atlikus bandymus nustatyta, kad programa sėkmingai suskaičiuoja pasikartojanč
 
 Čia pateikiamas programos sugeneruotas `zodziu_dazniai.txt` failas, kuriame matomi pasikartojantys žodžiai ir jų skaičius.
 
-<img width="2228" height="1024" alt="image" src="https://github.com/user-attachments/assets/eb59aa09-9d4b-4cd3-9ccf-954b14e514f8" />
+<img width="2254" height="1040" alt="image" src="https://github.com/user-attachments/assets/702802dc-cb1c-46e0-9189-1c96c1c4b4a9" />
 
 ### Cross-reference lentelė
 
 Čia pateikiamas `cross_reference.txt` failas, kuriame nurodyta, kuriose teksto eilutėse buvo rasti pasikartojantys žodžiai.
 
-<img width="2266" height="1044" alt="image" src="https://github.com/user-attachments/assets/d76c4e9c-e664-4cb9-8cb9-1337d4e98089" />
+<img width="2260" height="1044" alt="image" src="https://github.com/user-attachments/assets/2e0183c8-a17d-4514-a4dc-4dda82eb325f" />
 
 ### URL adresų paieška
 
 Čia pateikiamas `rasti_url.txt` failas, kuriame matomi programos surasti URL adresai.
 
-<img width="2232" height="1028" alt="image" src="https://github.com/user-attachments/assets/3dac8167-3945-444a-95f6-379bf52c4ae3" />
+<img width="2266" height="1032" alt="image" src="https://github.com/user-attachments/assets/1743fd4b-bdfb-434e-925d-5a2f5fac17b8" />
 
 ## Galutinės išvados
 
