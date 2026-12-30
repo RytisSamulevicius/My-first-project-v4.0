@@ -1,0 +1,103 @@
+Eilutes su pasikartojanciais zodziais:
+
+a: 3 33 39 41 42 43 44 51 56 63 67 
+akmens: 4 20 
+amžiaus: 22 43 
+amžius: 4 36 
+amžių: 4 36 
+aukštaičiai: 45 66 
+baltai: 25 38 51 
+baltijos: 12 15 65 
+baltų: 37 44 46 56 59 60 66 68 
+bronzos: 4 22 24 38 
+buvo: 15 32 37 62 64 
+dalis: 32 68 
+didėjo: 11 36 
+dirbiniai: 24 34 56 
+dirbinių: 8 22 
+ekspansiją: 60 63 
+elnių: 7 9 
+europos: 16 24 
+geležies: 4 34 36 39 
+gentys: 44 46 66 
+genčių: 47 56 68 
+gintaro: 22 23 37 
+gyventojų: 32 47 68 
+gyvulininkyste: 16 20 
+gyvulininkystės: 12 26 
+iki: 3 62 
+ir: 4 8 9 11 12 17 18 20 22 23 25 26 27 31 32 35 36 38 39 40 42 43 44 45 47 56 58 59 61 63 65 66 68 
+iš: 3 6 8 16 24 34 37 39 44 56 59 66 
+jos: 44 47 
+jotvingiai: 45 65 
+jotvingių: 58 63 
+jų: 18 44 68 
+kapinynų: 41 43 
+keramikos: 14 16 18 25 
+kito: 40 46 
+kr: 12 15 19 20 24 33 
+kristų: 2 10 16 31 35 
+kultūra: 5 10 14 15 18 19 25 41 42 43 
+kultūros: 8 16 17 41 
+laidoti: 33 41 
+laikotarpio: 8 47 
+laikotarpiu: 9 10 36 
+lietuviai: 45 46 66 
+lietuvių: 45 58 66 
+lietuvoje: 2 10 18 19 31 34 41 
+lietuvos: 6 7 8 16 19 24 25 41 43 52 66 67 68 
+lietuvą: 56 68 
+medžiokle: 9 11 
+nadruviai: 45 64 
+nemuno: 10 12 14 42 
+nuo: 2 19 39 41 43 56 63 
+ordinas: 60 62 63 68 
+ordino: 62 68 
+pabaigoje: 6 47 
+paleolito: 6 8 
+paltanavičius: 30 55 
+pasiekė: 6 16 
+pietų: 6 18 44 
+piliakalniai: 32 49 
+piliakalnis: 29 54 
+pilkapių: 25 42 43 
+pirmieji: 6 7 24 34 
+plitusia: 18 19 
+pr: 12 15 19 20 24 33 
+pradėjo: 33 44 60 62 63 
+pradėta: 31 39 
+prie: 11 61 
+prieš: 2 10 16 31 35 62 
+prūsų: 58 59 64 
+rytų: 19 25 31 43 44 
+sandūroje: 31 35 
+selemonas: 30 55 
+skalviai: 45 65 
+skatino: 27 56 
+su: 18 19 38 43 49 
+sėliai: 45 46 
+tapo: 43 49 
+teritorijoje: 7 8 
+teritoriją: 6 16 24 44 
+tik: 46 59 
+tūkstantmečio: 16 35 
+užkariauti: 62 64 65 
+vakarų: 18 25 43 44 
+valstybė: 58 67 
+valstybės: 3 57 66 
+vertėsi: 11 16 20 
+vidurio: 24 41 63 
+viduryje: 16 67 
+virvelinės: 16 18 
+vokiečių: 62 63 64 68 
+vėliau: 46 57 59 68 
+ėmė: 31 39 56 64 66 
+į: 4 5 19 24 37 56 59 60 63 68 
+Šiuo: 9 36 
+šiaurinių: 7 9 
+ūkio: 13 26 
+žemaičiai: 45 66 
+žemdirbystė: 40 43 48 
+žemes: 37 58 59 60 63 
+žemėlapis: 45 51 66 
+žmonės: 6 11 16 20 

@@ -6,5 +6,9 @@
 #include <set>
 
 void skaiciuotiZodzius();
+void ieskotiURL();
+
+std::string filtruotiZodi(const std::string& zodis);
+bool yraRaide(unsigned char c);
 
 #endif

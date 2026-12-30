@@ -3,6 +3,7 @@
 int main()
 {
     skaiciuotiZodzius();
+    ieskotiURL();
 
     return 0;
 }
